@@ -5,6 +5,7 @@
   "account_id": "d1d66b30d8f3822567dd75dc7459ecd0",
   "compatibility_date": "2026-10-19",
   "observability": { "enabled": true },
+  "routes": [{ "pattern": "gjretina.com", "custom_domain": true }],
   "workers_dev": true,
   "preview_urls": true,
   // Only public/ is served. Never point this at the repo root: it publishes .git.
